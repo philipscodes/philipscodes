@@ -16,6 +16,15 @@ I lead the technical design and delivery. I defined the advisor and management w
 ### Example scenario
 A fictional café asks for a five-page site. The advisor prepares a quote, then the café requests online ordering. The change produces a new scope and quote version; management can review exactly what changed without overwriting the original.
 
+## Watch the workflows
+
+Both clips are captioned illustrations using fictional data, not production screen recordings.
+
+| Demo | What it shows |
+| --- | --- |
+| [From enquiry to approved revision](../media/Sales-Desk-Quote-Revision.mp4) · 1:06 | A five-page website becomes an online-ordering project. The change creates a new quote version and needs a fresh approval. |
+| [When sending fails](../media/Sales-Desk-Safe-Delivery-Retry.mp4) · 1:04 | A dropped connection leaves delivery uncertain. Verify what happened before retrying, and keep the same issued document when a controlled retry is appropriate. |
+
 ### Status
 - **Web:** Invite-only UAE practice is live. Commercial customer sending is not enabled.
 - **Android:** Development and private build checks are underway. No published Android app.
