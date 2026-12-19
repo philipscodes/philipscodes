@@ -22,9 +22,9 @@ These narrated clips use a fictional café and illustrated screens, not producti
 
 | Demo | What it shows |
 | --- | --- |
-| [From enquiry to approved revision](../media/Sales-Desk-Quote-Revision-Presenter.mp4) · 1:06 | An online-ordering request changes the scope. The new quote version needs fresh approval; the original stays intact. [Silent original](../media/Sales-Desk-Quote-Revision.mp4) |
-| [When sending fails](../media/Sales-Desk-Safe-Delivery-Retry-Presenter.mp4) · 1:04 | Verify an uncertain send before retrying, and keep the same issued PDF when failure is confirmed. [Silent original](../media/Sales-Desk-Safe-Delivery-Retry.mp4) |
-| [Architecture and business controls](../media/Sales-Desk-Architecture-and-Controls-Presenter.mp4) · 1:16 | HTML/CSS/JavaScript, PHP, SQLite, and the React Native/Expo Android companion. The design keeps permissions, approvals, delivery history and recovery tied to the business process. |
+| [From enquiry to approved revision](../media/Sales-Desk-Quote-Revision-Animated.mp4) · 1:06 | An online-ordering request changes the scope. The new quote version needs fresh approval; the original stays intact. [Silent original](../media/Sales-Desk-Quote-Revision.mp4) |
+| [When sending fails](../media/Sales-Desk-Safe-Delivery-Retry-Animated.mp4) · 1:04 | Verify an uncertain send before retrying, and keep the same issued PDF when failure is confirmed. [Silent original](../media/Sales-Desk-Safe-Delivery-Retry.mp4) |
+| [Architecture and business controls](../media/Sales-Desk-Architecture-and-Controls-Animated.mp4) · 1:16 | HTML/CSS/JavaScript, PHP, SQLite, and the React Native/Expo Android companion. The design keeps permissions, approvals, delivery history and recovery tied to the business process. |
 
 ### Status
 - **Web:** Invite-only UAE practice is live. Commercial customer sending is not enabled.
