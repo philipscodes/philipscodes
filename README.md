@@ -15,7 +15,7 @@ Sales Desk brings that experience together in one project. I lead the technical 
 - Designed ERP quotation controls and separated development, testing, staging and production for a shared Access application.
 
 ### CV and professional credentials
-[Read the Operations & IT Operations CV](cv.md) · [Download the PDF CV](Biju-Philip-Jacob-Operations-and-IT-Operations-CV.pdf) · [Education and certificates](https://www.philipsjacob.com/credentials/)
+[Read the Operations & IT Operations CV](cv.md) · [Download the PDF CV](Biju-Philip-Jacob-Operations-and-IT-Operations-CV.pdf) · [View 15 professional certificates and awards](credentials/README.md)
 
 ### Websites
 [Personal portfolio](https://www.philipsjacob.com/) · [Vision 360 Media](https://www.vision360group.com/) · [Vision 360 AI & Automation](https://vision360.ae/) · [LinkedIn](https://www.linkedin.com/in/philip-jacob-0077bond/)
