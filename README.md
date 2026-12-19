@@ -1,16 +1,21 @@
 # Biju Philip Jacob
-**IT operations, business systems and process automation · UAE**
+**Operations & IT Operations | Business Systems Engineering | Process Automation**  
+United Arab Emirates
 
-I design business systems for the people who have to use them every day. My work starts with how sales, finance and operations actually run, then turns that into clearer workflows, better reporting and software that’s easier to manage and support.
+I work where operations, administration and technology meet. I’ve led day-to-day coordination across business teams, then turned what those teams needed into software, reporting and workflows they could use. My work spans ERP integration, SQL and relational database design, release controls, and AI-assisted software engineering.
 
-### Current project: Vision 360 Sales Desk
-I lead the technical design and delivery of an internal CRM and quoting app for my company, Vision 360 Media. It gives sales advisors a place to record prospects, prepare quotes and route exceptions for approval. The UAE web app is live for invitation-only practice. The Android companion is in development; it hasn’t been released.
+### Featured project · Vision 360 Sales Desk
+Sales Desk brings that experience together in one project. I lead the technical design and delivery: capturing enquiries, preparing quotes, managing versioned approvals, and handling delivery failures without losing a record or sending twice. The UAE web app is live for invited practice. The Android companion is in development.
 
 [Read the Sales Desk case study](projects/vision360-sales-desk.md)
 
-### Selected work
-- **Enterprise systems:** Coordinated business applications across nine international entities and planned a phased move from on-premises infrastructure to Microsoft Azure.
-- **Sales operations:** Built Excel VBA automation for recurring automotive commission reporting, replacing days of manual preparation with a repeatable workflow.
-- **Delivery and change control:** Designed ERP quotation approval flows and separated development, testing, staging and production for a shared Microsoft Access application.
+### Selected results
+- Coordinated business systems across nine international entities and planned a phased Azure migration.
+- Automated monthly automotive commission reporting with Excel VBA. Historical project records estimate preparation fell from two to three days to under 45 minutes, plus final verification.
+- Designed ERP quotation controls and separated development, testing, staging and production for a shared Access application.
 
-[Personal website](https://www.philipsjacob.com/) · [LinkedIn](https://www.linkedin.com/in/philip-jacob-0077bond/)
+### CV and professional credentials
+[Read the Operations & IT Operations CV](cv.md) · [Download the PDF CV](Biju-Philip-Jacob-Operations-and-IT-Operations-CV.pdf) · [Education and certificates](https://www.philipsjacob.com/credentials/)
+
+### Websites
+[Personal portfolio](https://www.philipsjacob.com/) · [Vision 360 Media](https://www.vision360group.com/) · [Vision 360 AI & Automation](https://vision360.ae/) · [LinkedIn](https://www.linkedin.com/in/philip-jacob-0077bond/)
