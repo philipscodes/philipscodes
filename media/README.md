@@ -1,5 +1,5 @@
 # Sales Desk: portfolio demo media
 
-The clips illustrate separate web workflows with fictional data. They are not production screen recordings and do not show any customer records, live payments or confidential pricing. They are captioned for silent playback.
+The three **Presenter** versions feature an illustrated guide, narration, and English captions. The two original silent clips are preserved. All scenes use invented data and illustrations, not production recordings. The architecture clip describes the Android stack, but does not show a released Android app.
 
-The Android companion is not shown. A device recording can be added after the test build has been verified.
+[Watch the workflows and architecture](../projects/vision360-sales-desk.md#watch-the-workflows)
