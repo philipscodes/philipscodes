@@ -18,12 +18,13 @@ A fictional café asks for a five-page site. The advisor prepares a quote, then 
 
 ## Watch the workflows
 
-Both clips are captioned illustrations using fictional data, not production screen recordings.
+These narrated clips use a fictional café and illustrated screens, not production recordings. Each can also be watched with the sound off.
 
 | Demo | What it shows |
 | --- | --- |
-| [From enquiry to approved revision](../media/Sales-Desk-Quote-Revision.mp4) · 1:06 | A five-page website becomes an online-ordering project. The change creates a new quote version and needs a fresh approval. |
-| [When sending fails](../media/Sales-Desk-Safe-Delivery-Retry.mp4) · 1:04 | A dropped connection leaves delivery uncertain. Verify what happened before retrying, and keep the same issued document when a controlled retry is appropriate. |
+| [From enquiry to approved revision](../media/Sales-Desk-Quote-Revision-Presenter.mp4) · 1:06 | An online-ordering request changes the scope. The new quote version needs fresh approval; the original stays intact. [Silent original](../media/Sales-Desk-Quote-Revision.mp4) |
+| [When sending fails](../media/Sales-Desk-Safe-Delivery-Retry-Presenter.mp4) · 1:04 | Verify an uncertain send before retrying, and keep the same issued PDF when failure is confirmed. [Silent original](../media/Sales-Desk-Safe-Delivery-Retry.mp4) |
+| [Architecture and business controls](../media/Sales-Desk-Architecture-and-Controls-Presenter.mp4) · 1:16 | HTML/CSS/JavaScript, PHP, SQLite, and the React Native/Expo Android companion. The design keeps permissions, approvals, delivery history and recovery tied to the business process. |
 
 ### Status
 - **Web:** Invite-only UAE practice is live. Commercial customer sending is not enabled.
