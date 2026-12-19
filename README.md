@@ -7,7 +7,7 @@ I work where operations, administration and technology meet. I’ve led day-to-d
 ### Featured project · Vision 360 Sales Desk
 Sales Desk brings that experience together in one project. I lead the technical design and delivery: capturing enquiries, preparing quotes, managing versioned approvals, and handling delivery failures without losing a record or sending twice. The UAE web app is live for invited practice. The Android companion is in development.
 
-[Read the Sales Desk case study](projects/vision360-sales-desk.md)
+[Read the case study and watch the demos](projects/vision360-sales-desk.md#watch-the-workflows)
 
 ### Selected results
 - Coordinated business systems across nine international entities and planned a phased Azure migration.
