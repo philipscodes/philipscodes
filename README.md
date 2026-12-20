@@ -9,6 +9,11 @@ Sales Desk brings that experience together in one project. I lead the technical 
 
 [Read the case study and watch the demos](projects/vision360-sales-desk.md#watch-the-workflows)
 
+### IT Operations Lab · Backup and recovery
+A runnable Python/SQLite drill using only synthetic data. It shows how I verify a backup, restore it in isolation, and reconcile later records without counting them twice or changing the source.
+
+[Run the drill or read the verification notes](projects/it-operations-lab/README.md)
+
 ### Selected results
 - Coordinated business systems across nine international entities and planned a phased Azure migration.
 - Automated monthly automotive commission reporting with Excel VBA. Historical project records estimate preparation fell from two to three days to under 45 minutes, plus final verification.
