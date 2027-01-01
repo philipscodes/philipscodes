@@ -1,7 +1,7 @@
 # AI-first business systems portfolio
 **Biju Philip Jacob · Enterprise systems, analytics & intelligent automation**
 
-These are four independent, working portfolio projects inspired by recurring buyer requirements and my enterprise systems experience. All data and business examples are fictional; these are not commissioned client implementations. The screenshots are captured from locally running applications, not concept illustrations.
+These are ten independent, working portfolio projects inspired by recurring buyer requirements and my enterprise systems experience. All data and business examples are fictional; these are not commissioned client implementations. The web screenshots are captured from locally running applications; the CommissionPilot image is an actual generated workbook render.
 
 | Project | Business capability | Stack | Verified tests |
 |---|---|---|---:|
@@ -9,6 +9,12 @@ These are four independent, working portfolio projects inspired by recurring buy
 | [FreightLens](#freightlens) | Freight-tender analysis and explainable procurement | Python, SQLite, REST, web UI | 25 |
 | [OrderFlow](#orderflow) | ERP sales and purchasing workflows | Python, SQLite, REST, role and approval controls | 27 |
 | [Knowledge Desk](#knowledge-desk) | Document retrieval, citations and evidence-backed Q&A | Python, SQLite FTS5, REST, responsive web UI | 26 |
+| [OpsWatch](#opswatch) | IT service assurance, asset and SLA monitoring | Python, SQLite, REST, CSS/JS | 21 |
+| [SignalForge](#signalforge) | Evidence-led prospect qualification and review | Python, SQLite, REST, CSV | 12 |
+| [CrawlLedger](#crawlledger) | Website quality and SEO remediation | Python, HTML fixtures, JSON/CSV, web UI | 49 |
+| [LedgerMatch](#ledgermatch) | Invoice, PO and receipt reconciliation | Python, SQLite, Decimal, PDF/CSV, REST | 31 |
+| [CommissionPilot](#commissionpilot) | Commission policy, exceptions and Excel reporting | Python, Excel, CSV/JSON | 21 |
+| [RelayGuard](#relayguard) | Reliable signed webhook ingestion and recovery | Node.js 24, SQLite, HMAC, REST | 46 |
 
 ## Reporting Studio
 
@@ -50,9 +56,69 @@ These are four independent, working portfolio projects inspired by recurring buy
 
 **Technical evidence:** 26 automated service and local HTTP tests. Five fictional policies, fifteen indexed passages. Example request: `POST /api/ask` with a JSON field named `question`. No external model call.
 
+## OpsWatch
+
+**Challenge:** Prioritize operational incidents, asset health, SLA risks and upcoming renewals in one view.
+
+**Solution:** A local service command centre with inventory, incident queue, renewal alerts, deterministic advisory summaries and CSV export. Eight fictional assets and four incidents demonstrate the approach.
+
+![OpsWatch actual dashboard](images/opswatch.png)
+
+**Technical evidence:** 21 repeatable automated checks, including local HTTP service behavior. No live device monitoring or operational intervention.
+
+## SignalForge
+
+**Challenge:** Convert scattered prospect evidence into a consistently prioritized B2B discovery workflow.
+
+**Solution:** Explainable evidence scores, deduplicated signals, approved draft queue, follow-up tracking and CSV workbench. The sample narrative adapter drafts a discovery question from controlled inputs.
+
+![SignalForge actual prospect qualification dashboard](images/signalforge.jpg)
+
+**Technical evidence:** 12 HTTP integration tests. Fictional companies only; no message sending or scraping.
+
+## CrawlLedger
+
+**Challenge:** Make website defects visible, prioritized and reproducible before release.
+
+**Solution:** A quality and SEO inspection tool for bundled local pages, with actionable alerts, filterable remediation queue and evidence export. The fictional baseline has 26 findings; the corrected fixture has none under the same rules.
+
+![CrawlLedger actual website audit dashboard](images/crawlledger.png)
+
+**Technical evidence:** 49 automated checks, including HTTP and fixture regression. No live website crawling or ranking promise.
+
+## LedgerMatch
+
+**Challenge:** Match purchase orders, invoices and receipts, and review differences before ledger closure.
+
+**Solution:** Decimal-based reconciliation, controlled CSV/PDF template intake, duplicate prevention, partial allocation, version-specific exception approval and audit evidence.
+
+![LedgerMatch actual reconciliation desk](images/ledgermatch.png)
+
+**Technical evidence:** 31 local HTTP tests, including role and approval controls. Fictional transactions only; no live finance posting.
+
+## CommissionPilot
+
+**Challenge:** Calculate sales commissions consistently, handle returns and incomplete evidence, and reconcile results in a practical workbook.
+
+**Solution:** A Python rules engine with effective input validation, tier/cap calculations, exception handling, exact Decimal rounding, CSV/JSON outputs and an Excel workbook with summary and checking formulas.
+
+![CommissionPilot actual workbook summary render](images/commissionpilot.png)
+
+**Technical evidence:** 21 repeatable Python tests, additional workbook checks, seven eligible and eight held fictional records. No payroll posting, VBA or native Excel automation.
+
+## RelayGuard
+
+**Challenge:** Receive events once, preserve tenant separation, recover from interruptions and track delivery outcomes.
+
+**Solution:** Authenticated signed intake, durable SQLite queue, replay protection, idempotent processing, retry/dead-letter state and operational dashboard. Delivery is mocked.
+
+![RelayGuard actual webhook operations dashboard](images/relayguard.jpg)
+
+**Technical evidence:** 46 tests covering local HTTP, signatures, replay, duplicate prevention and restart recovery. No production integration or live customer message delivery.
+
 ## Verification and delivery approach
 
-Independent repeat: **110/110 automated tests passed**, with live local HTTP tests. All four native interfaces loaded in a desktop and mobile Chromium viewport, with no JavaScript errors, failed local requests or horizontal page overflow in the tested initial screen. A sample Knowledge Desk query returned actual source citations.
+Independent repeat: **290/290 core automated tests passed**, including local HTTP checks. All nine web interfaces loaded in desktop and mobile Chromium viewports, with no JavaScript errors, failed local requests or horizontal page overflow in the tested initial screens. CommissionPilot is a workbook, verified separately with spreadsheet formula and calculation checks. A sample Knowledge Desk query returned actual source citations.
 
 AI integration is purpose-specific. In this portfolio, modeled or configurable AI boundaries are tested using controlled fixtures; automated business decisions remain deterministic. No external paid inference, production integration or end-customer data is claimed.
 

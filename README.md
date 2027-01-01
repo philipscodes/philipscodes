@@ -14,8 +14,14 @@ I combine more than 20 years of experience in business systems, enterprise IT an
 | **FreightLens** | Compare freight quotes and explain sourcing decisions using consistent cost, reliability and transit constraints. |
 | **OrderFlow** | Manage quotations, purchasing, receiving and invoicing through controlled workflows and REST APIs. |
 | **Knowledge Desk** | Retrieve operational knowledge with exact source evidence and a defined AI integration boundary. |
+| **OpsWatch** | Monitor assets, incidents, SLA risks and renewals. |
+| **SignalForge** | Qualify B2B prospects from evidence and manage review/follow-up. |
+| **CrawlLedger** | Find and prioritize website SEO and quality defects. |
+| **LedgerMatch** | Reconcile orders, invoices and receipts with traceable exception controls. |
+| **CommissionPilot** | Calculate commissions, exceptions and reconciled Excel summaries. |
+| **RelayGuard** | Validate signed webhook events and recover reliable delivery queues. |
 
-The four independent applications use fictional data and passed 110 automated tests in total, including local HTTP tests. The public case studies contain actual running interface screenshots and limited technical examples; complete source is kept private.
+The ten independent working projects use fictional data and passed 290 core automated tests in total, including local HTTP tests. The public case studies contain actual application screenshots, workbook renders and limited technical examples; complete source is kept private.
 
 ### Featured project · Vision 360 Sales Desk
 Sales Desk brings that experience together in one project. I lead the technical design and delivery: capturing enquiries, preparing quotes, managing versioned approvals, and handling delivery failures without losing a record or sending twice.
