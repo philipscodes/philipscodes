@@ -20,8 +20,9 @@ I combine more than 20 years of experience in business systems, enterprise IT an
 | **LedgerMatch** | Reconcile orders, invoices and receipts with traceable exception controls. |
 | **CommissionPilot** | Calculate commissions, exceptions and reconciled Excel summaries. |
 | **RelayGuard** | Validate signed webhook events and recover reliable delivery queues. |
+| **[IntakeBridge](projects/ai-business-systems/intakebridge/README.md)** | Route incoming requests, avoid duplicates and review first-response drafts using a simulated CRM connector. |
 
-The ten independent working projects use fictional data and passed 290 core automated tests in total, including local HTTP tests. The public case studies contain actual application screenshots, workbook renders and limited technical examples; complete source is kept private.
+The eleven independent working projects use fictional data and passed 312 core automated tests in total, including local HTTP tests. The public case studies contain actual application screenshots, workbook renders and limited technical examples; complete source is kept private.
 
 ### Featured project · Vision 360 Sales Desk
 Sales Desk brings that experience together in one project. I lead the technical design and delivery: capturing enquiries, preparing quotes, managing versioned approvals, and handling delivery failures without losing a record or sending twice.

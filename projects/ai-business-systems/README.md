@@ -1,7 +1,7 @@
 # AI-first business systems portfolio
 **Biju Philip Jacob · Enterprise systems, analytics & intelligent automation**
 
-These are ten independent, working portfolio projects inspired by recurring buyer requirements and my enterprise systems experience. All data and business examples are fictional; these are not commissioned client implementations. The web screenshots are captured from locally running applications; the CommissionPilot image is an actual generated workbook render.
+These are eleven independent, working portfolio projects inspired by recurring buyer requirements and my enterprise systems experience. All data and business examples are fictional; these are not commissioned client implementations. The web screenshots are captured from locally running applications; the CommissionPilot image is an actual generated workbook render.
 
 | Project | Business capability | Stack | Verified tests |
 |---|---|---|---:|
@@ -15,6 +15,7 @@ These are ten independent, working portfolio projects inspired by recurring buye
 | [LedgerMatch](#ledgermatch) | Invoice, PO and receipt reconciliation | Python, SQLite, Decimal, PDF/CSV, REST | 31 |
 | [CommissionPilot](#commissionpilot) | Commission policy, exceptions and Excel reporting | Python, Excel, CSV/JSON | 21 |
 | [RelayGuard](#relayguard) | Reliable signed webhook ingestion and recovery | Node.js 24, SQLite, HMAC, REST | 46 |
+| [IntakeBridge](intakebridge/README.md) | Request intake, routing, deduplication and mock CRM/draft review | Python, SQLite, REST, responsive UI | 22 |
 
 ## Reporting Studio
 
