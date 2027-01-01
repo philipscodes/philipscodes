@@ -106,6 +106,16 @@ These are ten independent, working portfolio projects inspired by recurring buye
 
 **Technical evidence:** 21 repeatable Python tests, additional workbook checks, seven eligible and eight held fictional records. No payroll posting, VBA or native Excel automation.
 
+### CommissionPilot extension — daily hours and tip allocation
+
+An independent synthetic demonstration of configurable hours-based allocation and exception review. It aggregates eligible hours by calendar day, applies declared weights, distributes rounded cents deterministically, and holds days with missing, duplicate, zero-weight or invalid input.
+
+![CommissionPilot extension, actual fictional workbook overview showing known input, draft allocation and held amounts](images/commissionpilot-tip-overview.png)
+
+![CommissionPilot extension, actual fictional daily workbook review showing allocated and held days](images/commissionpilot-tip-daily-review.png)
+
+**Technical evidence:** 25 additional automated tests passed; the generated Excel workbook's reconciliation formulas were independently recalculated and checked. The seven-day fictional example reconciles USD 455.00 of known input to USD 280.00 in draft shares and USD 175.00 held for correction, with USD 0.00 known difference. This is an allocation review demonstration, not payroll, wage-law advice, payment approval, client work or a production deployment. Native Microsoft Excel and VBA execution were not tested.
+
 ## RelayGuard
 
 **Challenge:** Receive events once, preserve tenant separation, recover from interruptions and track delivery outcomes.
